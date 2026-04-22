@@ -1,0 +1,22 @@
+{
+  "kind": "collectionType",
+  "collectionName": "experiences",
+  "info": {
+    "singularName": "experience",
+    "pluralName": "experiences",
+    "displayName": "Experience"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "company": { "type": "string", "required": true },
+    "role": { "type": "string", "required": true },
+    "startDate": { "type": "date", "required": true },
+    "endDate": { "type": "date" },
+    "location": { "type": "string" },
+    "description": { "type": "richtext" },
+    "responsibilities": { "type": "json" },
+    "techStack": { "type": "json" }
+  }
+}

@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 224 71% 4%;
+  --muted: 220 14% 96%;
+  --muted-foreground: 220 9% 46%;
+  --border: 220 13% 91%;
+  --primary: 221 83% 53%;
+  --primary-foreground: 210 40% 98%;
+  --accent: 217 91% 60%;
+}
+
+.dark {
+  --background: 224 71% 4%;
+  --foreground: 210 40% 98%;
+  --muted: 215 28% 17%;
+  --muted-foreground: 217 10% 65%;
+  --border: 217 19% 27%;
+  --primary: 217 91% 60%;
+  --primary-foreground: 224 71% 4%;
+  --accent: 213 94% 68%;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+}
+
+.container-custom {
+  @apply mx-auto w-full max-w-6xl px-4 md:px-6;
+}
+
+.card {
+  @apply rounded-xl border border-border/70 bg-background/80 p-5 shadow-sm backdrop-blur;
+}

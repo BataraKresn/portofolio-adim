@@ -1,0 +1,523 @@
+[
+  {
+    "title": "Ansible Server Automation",
+    "slug": "ansible-server-automation",
+    "shortDesc": "Automation Ansible API Mobile",
+    "longDesc": "Automation Ansible API Mobile Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2025-12-17",
+    "endDate": "2025-12-17",
+    "techStack": [
+      "Shell",
+      "Ansible",
+      "Automation"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/ansible-server-automation",
+      "demo": ""
+    },
+    "featured": true
+  },
+  {
+    "title": "Elasticsearch Metrics",
+    "slug": "elasticsearch-metrics",
+    "shortDesc": "Untuk ElasticSearch 8.13.4",
+    "longDesc": "Untuk ElasticSearch 8.13.4 Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2025-09-27",
+    "endDate": "2025-09-27",
+    "techStack": [
+      "Shell",
+      "ElasticSearch"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/elasticsearch-metrics",
+      "demo": ""
+    },
+    "featured": true
+  },
+  {
+    "title": "Elastic Search",
+    "slug": "elastic-search",
+    "shortDesc": "Development or Production",
+    "longDesc": "Development or Production Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2025-09-27",
+    "endDate": "2025-09-27",
+    "techStack": [
+      "Shell",
+      "ElasticSearch"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/elastic-search",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Monitoring Grafana Promteus",
+    "slug": "monitoring-grafana-promteus",
+    "shortDesc": "Repository BataraKresn/monitoring-grafana-promteus untuk implementasi Monitoring Grafana Promteus.",
+    "longDesc": "Repository BataraKresn/monitoring-grafana-promteus untuk implementasi Monitoring Grafana Promteus. Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2025-09-17",
+    "endDate": "2025-09-18",
+    "techStack": [
+      "Shell",
+      "Grafana"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/monitoring-grafana-promteus",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Mongodb",
+    "slug": "mongodb",
+    "shortDesc": "Repository BataraKresn/mongodb untuk implementasi Mongodb.",
+    "longDesc": "Repository BataraKresn/mongodb untuk implementasi Mongodb. Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Database / DevOps Engineer",
+    "startDate": "2025-09-18",
+    "endDate": "2025-09-18",
+    "techStack": [
+      "Shell",
+      "MongoDB"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/mongodb",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Pentest Fullstack",
+    "slug": "pentest-fullstack",
+    "shortDesc": "FE BE Dockerize",
+    "longDesc": "FE BE Dockerize Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Security / DevOps Engineer",
+    "startDate": "2025-08-04",
+    "endDate": "2025-09-13",
+    "techStack": [
+      "TypeScript",
+      "Docker",
+      "Security"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/Pentest-Fullstack",
+      "demo": ""
+    },
+    "featured": true
+  },
+  {
+    "title": "Database Storage",
+    "slug": "database-storage",
+    "shortDesc": "Postgresql & MinIO",
+    "longDesc": "Postgresql & MinIO Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Data Platform Engineer",
+    "startDate": "2025-07-30",
+    "endDate": "2025-07-31",
+    "techStack": [
+      "Shell",
+      "PostgreSQL"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/database-storage",
+      "demo": ""
+    },
+    "featured": true
+  },
+  {
+    "title": "Kong API Gateway",
+    "slug": "kong-api-gateway",
+    "shortDesc": "API Gateway With KONGA GUI",
+    "longDesc": "API Gateway With KONGA GUI Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2025-07-30",
+    "endDate": "2025-07-31",
+    "techStack": [
+      "Shell",
+      "API Gateway"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/Kong-API-Gateway",
+      "demo": ""
+    },
+    "featured": true
+  },
+  {
+    "title": "Pentest Toolbox",
+    "slug": "pentest-toolbox",
+    "shortDesc": "pentest-toolbox",
+    "longDesc": "pentest-toolbox Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Security / DevOps Engineer",
+    "startDate": "2025-07-28",
+    "endDate": "2025-07-29",
+    "techStack": [
+      "Shell",
+      "Security"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/pentest-toolbox",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Mysql Cluster",
+    "slug": "mysql-cluster",
+    "shortDesc": "mysql-cluster",
+    "longDesc": "mysql-cluster Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Database / DevOps Engineer",
+    "startDate": "2025-07-23",
+    "endDate": "2025-07-24",
+    "techStack": [
+      "Shell",
+      "MySQL"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/mysql-cluster",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Trigger Deploy",
+    "slug": "trigger-deploy",
+    "shortDesc": "trigger-deploy",
+    "longDesc": "trigger-deploy Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2025-07-15",
+    "endDate": "2025-07-22",
+    "techStack": [
+      "Python",
+      "Deployment"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/trigger-deploy",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Deploy Servers Sl",
+    "slug": "deploy-servers-sl",
+    "shortDesc": "Repository BataraKresn/Deploy-Servers-sl untuk implementasi Deploy Servers Sl.",
+    "longDesc": "Repository BataraKresn/Deploy-Servers-sl untuk implementasi Deploy Servers Sl. Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2025-07-16",
+    "endDate": "2025-07-18",
+    "techStack": [
+      "TypeScript",
+      "Deployment"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/Deploy-Servers-sl",
+      "demo": "https://v0-docker-deploy-trigger-iu.vercel.app"
+    },
+    "featured": false
+  },
+  {
+    "title": "Hadoop 3.3.6",
+    "slug": "hadoop-3.3.6",
+    "shortDesc": "new-configuration",
+    "longDesc": "new-configuration Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Data Platform Engineer",
+    "startDate": "2024-05-21",
+    "endDate": "2024-07-19",
+    "techStack": [
+      "Shell",
+      "Hadoop"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/hadoop-3.3.6",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Mongo Replica 7",
+    "slug": "mongo-replica-7",
+    "shortDesc": "mongo-replica-7",
+    "longDesc": "mongo-replica-7 Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Database / DevOps Engineer",
+    "startDate": "2024-07-13",
+    "endDate": "2024-07-13",
+    "techStack": [
+      "Shell",
+      "MongoDB"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/mongo-replica-7",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Mongo Replica",
+    "slug": "mongo-replica",
+    "shortDesc": "mongo-replica",
+    "longDesc": "mongo-replica Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Database / DevOps Engineer",
+    "startDate": "2024-07-13",
+    "endDate": "2024-07-13",
+    "techStack": [
+      "Shell",
+      "MongoDB"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/mongo-replica",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Airflow 2.3.2",
+    "slug": "airflow-2.3.2",
+    "shortDesc": "Repository BataraKresn/airflow-2.3.2 untuk implementasi Airflow 2.3.2.",
+    "longDesc": "Repository BataraKresn/airflow-2.3.2 untuk implementasi Airflow 2.3.2. Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Data Platform Engineer",
+    "startDate": "2024-06-24",
+    "endDate": "2024-06-24",
+    "techStack": [
+      "Shell",
+      "Airflow"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/airflow-2.3.2",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Docker Hadoop Airflow Spark",
+    "slug": "docker-hadoop-airflow-spark",
+    "shortDesc": "Repository BataraKresn/docker-hadoop-airflow-spark untuk implementasi Docker Hadoop Airflow Spark.",
+    "longDesc": "Repository BataraKresn/docker-hadoop-airflow-spark untuk implementasi Docker Hadoop Airflow Spark. Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Data Platform Engineer",
+    "startDate": "2024-04-29",
+    "endDate": "2024-05-03",
+    "techStack": [
+      "Shell",
+      "Docker",
+      "Airflow",
+      "Hadoop",
+      "Spark"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/docker-hadoop-airflow-spark",
+      "demo": ""
+    },
+    "featured": true
+  },
+  {
+    "title": "Bigdata Udemy",
+    "slug": "bigdata-udemy",
+    "shortDesc": "Repository BataraKresn/bigdata-udemy untuk implementasi Bigdata Udemy.",
+    "longDesc": "Repository BataraKresn/bigdata-udemy untuk implementasi Bigdata Udemy. Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Data Platform Engineer",
+    "startDate": "2024-04-26",
+    "endDate": "2024-04-26",
+    "techStack": [
+      "Shell"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/bigdata-udemy",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Bigdata Cluster",
+    "slug": "bigdata-cluster",
+    "shortDesc": "cluster-bigdata-as-services",
+    "longDesc": "cluster-bigdata-as-services Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Data Platform Engineer",
+    "startDate": "2024-03-28",
+    "endDate": "2024-04-02",
+    "techStack": [
+      "Shell"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/bigdata-cluster",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Docker Swarm Bigdata",
+    "slug": "docker-swarm-bigdata",
+    "shortDesc": "Repository BataraKresn/docker-swarm-bigdata untuk implementasi Docker Swarm Bigdata.",
+    "longDesc": "Repository BataraKresn/docker-swarm-bigdata untuk implementasi Docker Swarm Bigdata. Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Data Platform Engineer",
+    "startDate": "2024-02-16",
+    "endDate": "2024-02-16",
+    "techStack": [
+      "Python",
+      "Docker"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/docker-swarm-bigdata",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Coturn",
+    "slug": "coturn",
+    "shortDesc": "COturn-dev",
+    "longDesc": "COturn-dev Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2023-12-09",
+    "endDate": "2023-12-09",
+    "techStack": [
+      "Software Engineering"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/coturn",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Node App",
+    "slug": "node-app",
+    "shortDesc": "ci cd node app",
+    "longDesc": "ci cd node app Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2023-11-11",
+    "endDate": "2023-11-28",
+    "techStack": [
+      "JavaScript",
+      "CI/CD"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/node-app",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Python Ci Cd",
+    "slug": "python-ci-cd",
+    "shortDesc": "Repository BataraKresn/python-ci-cd untuk implementasi Python Ci Cd.",
+    "longDesc": "Repository BataraKresn/python-ci-cd untuk implementasi Python Ci Cd. Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2023-11-10",
+    "endDate": "2023-11-10",
+    "techStack": [
+      "Python",
+      "CI/CD"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/python-ci-cd",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Nexus CI Pipeline",
+    "slug": "nexus-ci-pipeline",
+    "shortDesc": "Repository BataraKresn/nexus-CI-Pipeline untuk implementasi Nexus CI Pipeline.",
+    "longDesc": "Repository BataraKresn/nexus-CI-Pipeline untuk implementasi Nexus CI Pipeline. Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2023-11-10",
+    "endDate": "2023-11-10",
+    "techStack": [
+      "HTML",
+      "CI/CD"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/nexus-CI-Pipeline",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Go Example",
+    "slug": "go-example",
+    "shortDesc": "Repository BataraKresn/go-example untuk implementasi Go Example.",
+    "longDesc": "Repository BataraKresn/go-example untuk implementasi Go Example. Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2023-11-10",
+    "endDate": "2023-11-10",
+    "techStack": [
+      "Go"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/go-example",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Jenkins Grafana Prometheus Cadvisor",
+    "slug": "jenkins-grafana-prometheus-cadvisor-",
+    "shortDesc": "Operation",
+    "longDesc": "Operation Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2023-11-09",
+    "endDate": "2023-11-09",
+    "techStack": [
+      "Jenkins",
+      "Grafana",
+      "Prometheus"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/jenkins-grafana-prometheus-cadvisor-",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Postgresql Pgadmin",
+    "slug": "postgresql-pgadmin",
+    "shortDesc": "prod-postgresql-pgadmin",
+    "longDesc": "prod-postgresql-pgadmin Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "Database / DevOps Engineer",
+    "startDate": "2023-09-20",
+    "endDate": "2023-09-20",
+    "techStack": [
+      "PostgreSQL"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/postgresql-pgadmin",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "App Perpus",
+    "slug": "app-perpus",
+    "shortDesc": "Repository BataraKresn/app-perpus untuk implementasi App Perpus.",
+    "longDesc": "Repository BataraKresn/app-perpus untuk implementasi App Perpus. Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2021-11-15",
+    "endDate": "2021-11-15",
+    "techStack": [
+      "CSS"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/app-perpus",
+      "demo": ""
+    },
+    "featured": false
+  },
+  {
+    "title": "Inventory Barang",
+    "slug": "inventory_barang",
+    "shortDesc": "iventory barang",
+    "longDesc": "iventory barang Disinkronkan otomatis dari GitHub pada 2026-03-05.",
+    "role": "DevOps Engineer",
+    "startDate": "2020-01-13",
+    "endDate": "2020-01-13",
+    "techStack": [
+      "Software Engineering"
+    ],
+    "links": {
+      "github": "https://github.com/BataraKresn/Inventory_barang",
+      "demo": ""
+    },
+    "featured": false
+  }
+]

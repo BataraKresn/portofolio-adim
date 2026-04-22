@@ -1,0 +1,53 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+*.swp
+*.swo
+*~
+
+.vscode/*
+!.vscode/extensions.json
+
+# =========================
+# Dependencies
+# =========================
+node_modules/
+**/node_modules/
+frontend_node_modules/
+
+# =========================
+# Build outputs
+# =========================
+.next/
+out/
+
+# Strapi generated app data (mounted/generated locally)
+cms/.cache/
+cms/build/
+cms/.tmp/
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# Logs / temp
+# =========================
+*.log
+*.pid
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Docker bind-mount runtime data
+# =========================
+data/
+
+# Local service volume dirs
+postgres/

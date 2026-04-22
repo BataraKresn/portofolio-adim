@@ -1,0 +1,21 @@
+{
+  auto_https off
+}
+
+:{$CADDY_PROXY_PORT} {
+  encode gzip zstd
+
+  @main host {$PORTFOLIO_DOMAIN}
+  handle @main {
+    reverse_proxy frontend:3000
+  }
+
+  @cms host {$CMS_DOMAIN}
+  handle @cms {
+    reverse_proxy strapi:1337
+  }
+
+  handle {
+    respond "unknown host" 404
+  }
+}

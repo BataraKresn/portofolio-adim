@@ -1,0 +1,22 @@
+{
+  "kind": "collectionType",
+  "collectionName": "skills",
+  "info": {
+    "singularName": "skill",
+    "pluralName": "skills",
+    "displayName": "Skill"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "name": { "type": "string", "required": true, "unique": true },
+    "category": {
+      "type": "enumeration",
+      "enum": ["Infrastructure", "Cloud", "Virtualization", "Containers", "Monitoring", "Networking", "DB", "Other"],
+      "required": true
+    },
+    "level": { "type": "string" },
+    "icon": { "type": "string" }
+  }
+}

@@ -1,0 +1,25 @@
+services:
+  caddy:
+    image: caddy:2.8-alpine
+    container_name: portfolio_caddy
+    restart: always
+    depends_on:
+      - frontend
+      - strapi
+    environment:
+      PORTFOLIO_DOMAIN: ${PORTFOLIO_DOMAIN}
+      CMS_DOMAIN: ${CMS_DOMAIN}
+      CADDY_PROXY_PORT: ${CADDY_PROXY_PORT:-8081}
+    ports:
+      - "${CADDY_PROXY_PORT:-8081}:${CADDY_PROXY_PORT:-8081}"
+    volumes:
+      - ./infra/caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - /data-jenkins/portofolio-website-adim/data/caddy/data:/data
+      - /data-jenkins/portofolio-website-adim/data/caddy/config:/config
+    networks:
+      - appnet
+
+networks:
+  appnet:
+    external: true
+    name: portofolio-website-adim_appnet

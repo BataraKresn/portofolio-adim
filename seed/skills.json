@@ -1,0 +1,47 @@
+[
+  { "name": "Server", "category": "Infrastructure" },
+  { "name": "Storage", "category": "Infrastructure" },
+  { "name": "Router", "category": "Networking" },
+  { "name": "Switch", "category": "Networking" },
+  { "name": "Firewall", "category": "Networking" },
+
+  { "name": "RHEL", "category": "Infrastructure" },
+  { "name": "SUSE", "category": "Infrastructure" },
+  { "name": "Ubuntu", "category": "Infrastructure" },
+  { "name": "AD", "category": "Infrastructure" },
+  { "name": "DHCP", "category": "Infrastructure" },
+  { "name": "DNS", "category": "Infrastructure" },
+  { "name": "Proxy", "category": "Infrastructure" },
+  { "name": "Web Service", "category": "Infrastructure" },
+  { "name": "Mail Service", "category": "Infrastructure" },
+  { "name": "SNMP", "category": "Monitoring" },
+  { "name": "Syslog", "category": "Monitoring" },
+  { "name": "Backup/Restore", "category": "Infrastructure" },
+
+  { "name": "Grafana", "category": "Monitoring" },
+  { "name": "Prometheus", "category": "Monitoring" },
+
+  { "name": "Mikrotik", "category": "Networking" },
+  { "name": "VLAN", "category": "Networking" },
+  { "name": "VPN L2TP", "category": "Networking" },
+  { "name": "VPN PPTP", "category": "Networking" },
+  { "name": "VPN Site-to-Site", "category": "Networking" },
+
+  { "name": "KVM", "category": "Virtualization" },
+  { "name": "Proxmox", "category": "Virtualization" },
+  { "name": "ESXi", "category": "Virtualization" },
+  { "name": "oVirt", "category": "Virtualization" },
+
+  { "name": "Docker", "category": "Containers" },
+  { "name": "Docker Swarm", "category": "Containers" },
+  { "name": "Kubernetes", "category": "Containers" },
+
+  { "name": "MariaDB", "category": "DB" },
+  { "name": "MySQL", "category": "DB" },
+  { "name": "HA Clustering", "category": "DB" },
+
+  { "name": "GCP", "category": "Cloud" },
+  { "name": "AWS", "category": "Cloud" },
+  { "name": "DigitalOcean", "category": "Cloud" },
+  { "name": "Alibaba Cloud", "category": "Cloud" }
+]

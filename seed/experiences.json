@@ -1,0 +1,58 @@
+[
+  {
+    "company": "PT Posco ICT Indonesia",
+    "role": "Engineer Hardware",
+    "startDate": "2014-02-01",
+    "endDate": "2015-12-31",
+    "location": "Indonesia",
+    "description": "Menangani perangkat keras dan dukungan infrastruktur awal untuk kebutuhan operasional.",
+    "responsibilities": [
+      "Troubleshooting hardware server dan perangkat jaringan",
+      "Monitoring performa perangkat dan preventive maintenance",
+      "Koordinasi dengan tim operasional untuk continuity layanan"
+    ],
+    "techStack": ["Server", "Storage", "Networking"]
+  },
+  {
+    "company": "PT Indoglobal Nusa Persada",
+    "role": "System Administrator",
+    "startDate": "2016-09-01",
+    "endDate": "2021-09-30",
+    "location": "Indonesia",
+    "description": "Membangun dan memelihara layanan Linux, virtualisasi, dan keamanan jaringan perusahaan.",
+    "responsibilities": [
+      "Administrasi Linux (RHEL/SUSE/Ubuntu)",
+      "Deploy layanan AD, DHCP, DNS, Proxy, Web, Mail",
+      "Backup/restore dan hardening sistem"
+    ],
+    "techStack": ["Linux", "VMware", "Mikrotik", "Firewall", "Backup"]
+  },
+  {
+    "company": "PT Jaringan Pemberitaan Nusantara Negeriku",
+    "role": "IT Networking & SysAdmin",
+    "startDate": "2021-12-01",
+    "endDate": "2022-03-31",
+    "location": "Indonesia",
+    "description": "Fokus pada stabilitas network dan operasi sistem untuk layanan media digital.",
+    "responsibilities": [
+      "Desain segmentasi VLAN dan VPN",
+      "Optimasi monitoring dan alerting operasional",
+      "Automasi task harian admin"
+    ],
+    "techStack": ["Networking", "VPN", "Monitoring", "Linux"]
+  },
+  {
+    "company": "PT Semesta Arus Teknologi",
+    "role": "System Administrator | DevOps Engineer Enthusiast",
+    "startDate": "2022-10-01",
+    "endDate": null,
+    "location": "Indonesia",
+    "description": "Mengembangkan fondasi DevOps untuk reliability, automation, dan observability modern.",
+    "responsibilities": [
+      "Implementasi container platform (Docker, Kubernetes)",
+      "Monitoring stack Grafana + Prometheus",
+      "Eksplorasi cloud workload di AWS, GCP, DO"
+    ],
+    "techStack": ["Docker", "Kubernetes", "Grafana", "Prometheus", "Cloud"]
+  }
+]

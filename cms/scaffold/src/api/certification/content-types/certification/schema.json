@@ -1,0 +1,20 @@
+{
+  "kind": "collectionType",
+  "collectionName": "certifications",
+  "info": {
+    "singularName": "certification",
+    "pluralName": "certifications",
+    "displayName": "Certification"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": { "type": "string", "required": true },
+    "issuer": { "type": "string", "required": true },
+    "date": { "type": "date", "required": true },
+    "imageUrl": { "type": "string" },
+    "credentialUrl": { "type": "string" },
+    "type": { "type": "enumeration", "enum": ["cert", "training"], "required": true }
+  }
+}
